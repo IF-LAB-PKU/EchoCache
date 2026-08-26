@@ -9,10 +9,6 @@
 <a href='https://github.com/IF-LAB-PKU/EchoCache'><img src='https://img.shields.io/github/stars/IF-LAB-PKU/EchoCache?style=social'></a>
 </p>
 
-[TODO: Insert a Teaser GIF or Model Architecture Image here]
-<i>EchoCache dynamically adjusts the refresh rate of DiT latents based on audio saliency anchors, achieving significant acceleration without compromising lip-sync quality.</i>
-</div>
-
 ---
 
 ## 🔥 News
@@ -117,19 +113,17 @@ Additionally, we thank the developers of the following libraries:
 If you find EchoCache useful for your research, please cite our paper:
 
 ```bibtex
-@article{echocache2025,
-  title   = {EchoCache: Audio-Driven Adaptive Caching for Accelerating Video Diffusion Transformers},
-  author  = {},
-  journal = {},
-  year    = {2026}
+@inproceedings{chen2026echocache,
+  author    = {Jiayu Chen and Xiaoyu Wu and Rongshan Gao and Maoliang Li
+               and Zihao Zheng and Xinhao Sun and Hailong Zou
+               and Guojie Luo and Xiang Chen},
+  title     = {{EchoCache}: Energy-Guided Cross-Modal Caching for Efficient
+               Audio-Driven Video Generation},
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  year      = {2026}
 }
 ```
 
----
-
-## 📄 License
-This project is released under the [MIT License](LICENSE).  
-**Note:** The base models (Wan2.2, LongCat-Avatar) may have their own licenses – please ensure compliance when using them.
 
 ---
 
